@@ -1,0 +1,30 @@
+/* Jellybeans accents for GTK3 apps and file choosers */
+
+@define-color jb_bg #151515;
+@define-color jb_sel #464d91;
+@define-color jb_orange #ffa460;
+@define-color jb_fg #dedede;
+
+@define-color theme_selected_bg_color @jb_sel;
+@define-color theme_selected_fg_color #eeeeee;
+@define-color theme_bg_color @jb_bg;
+@define-color theme_fg_color @jb_fg;
+
+button,
+entry,
+combobox,
+notebook,
+switch {
+    border-radius: 0;
+}
+
+row:selected,
+treeview:selected,
+list:selected {
+    background-color: @jb_sel;
+    color: #eeeeee;
+}
+
+treeview:hover {
+    background-color: rgba(70, 77, 145, 0.25);
+}
